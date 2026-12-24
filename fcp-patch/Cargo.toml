@@ -1,0 +1,13 @@
+[package]
+name = "fcp_patch"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "fcp_patch"
+crate-type = ["cdylib"]
+
+[profile.release]
+opt-level = 3
+strip = true
+lto = true

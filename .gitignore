@@ -1,0 +1,19 @@
+# Rust
+target/
+**/*.rs.bk
+Cargo.lock
+
+# Compiled dylibs (users should build their own)
+*.dylib
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+.idea/
+.vscode/
+
+# OS backup files
+*.bak
+*.orig
